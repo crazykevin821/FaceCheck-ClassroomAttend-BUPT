@@ -19,20 +19,19 @@ import pandas as pd
 from PIL import Image, ImageDraw, ImageOps, ImageTk, ImageChops
 
 
-ROOT = Path(__file__).resolve().parents[1]
 APP_DIR = Path(__file__).resolve().parent
+ROOT = APP_DIR.parent
 DATA_DIR = APP_DIR / "data"
 EXPORT_DIR = APP_DIR / "exports"
 SNAPSHOT_DIR = DATA_DIR / "unknown_snapshots"
 PROOFS_DIR = DATA_DIR / "leave_proofs"
 DB_PATH = DATA_DIR / "attendance.db"
-FACES_DIR = ROOT / "0528" / "TestData" / "Faces"
-ALGORITHM_DIR = ROOT / "0528" / "Algorithm"
-YUNET_PATH = ALGORITHM_DIR / "onnx_models" / "face_detection_yunet_2023mar.onnx"
-SFACE_PATH = ALGORITHM_DIR / "onnx_models" / "face_recognition_sface_2021dec.onnx"
-FEATURES_PATH = ALGORITHM_DIR / "sface_features.npz"
-LOGO_WIDE = ROOT / "微信图片_20250407092911.png"
-LOGO_ICON = ROOT / "微信图片_20250407093221.png"
+FACES_DIR = DATA_DIR / "faces"
+YUNET_PATH = APP_DIR / "resources" / "models" / "face_detection_yunet_2023mar.onnx"
+SFACE_PATH = APP_DIR / "resources" / "models" / "face_recognition_sface_2021dec.onnx"
+FEATURES_PATH = DATA_DIR / "sface_features.npz"
+LOGO_WIDE = APP_DIR / "resources" / "logo_wide.png"
+LOGO_ICON = APP_DIR / "resources" / "logo_icon.png"
 
 BG = "#F2F2F7"        # iOS Grouped Table View Background
 CARD = "#FFFFFF"      # Card background
