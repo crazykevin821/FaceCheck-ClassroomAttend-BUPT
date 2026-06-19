@@ -4019,7 +4019,7 @@ class App(tk.Tk):
         for idx, r in enumerate(rows, 1):
             data.append({
                 "序号": idx,
-                "学号": r["student_id"],
+                "学号": f"\t{r['student_id']}",
                 "姓名": r["name"],
                 "班级": r["class_name"],
                 "课程": r["course_name"],
@@ -4085,7 +4085,7 @@ class App(tk.Tk):
                     rate = f"{(present_days / total_days * 100):.1f}%" if total_days > 0 else "100.0%"
                     summary_data.append({
                         "序号": idx,
-                        "学号": stu["id"],
+                        "学号": f"\t{stu['id']}",
                         "姓名": stu["name"],
                         "班级": stu["class_name"],
                         "课程": course["name"],
@@ -4153,7 +4153,7 @@ class App(tk.Tk):
                     for idx, stu in enumerate(students, 1):
                         row = {
                             "序号": idx,
-                            "学号": stu["id"],
+                            "学号": f"\t{stu['id']}",
                             "姓名": stu["name"],
                             "班级": stu["class_name"]
                         }
@@ -4283,7 +4283,7 @@ class App(tk.Tk):
                 status, sign_in, sign_out = "旷课", "-", "-"
             rows.append({
                 "序号": idx,
-                "学号": stu["id"],
+                "学号": f"\t{stu['id']}",
                 "姓名": stu["name"],
                 "班级": stu["class_name"],
                 "课程": course["name"],
