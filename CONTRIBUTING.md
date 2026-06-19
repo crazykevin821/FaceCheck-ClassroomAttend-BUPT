@@ -1,6 +1,6 @@
 # 贡献指南
 
-感谢你对 FaceAttend 的关注！欢迎提交 Bug 报告、功能建议和代码贡献。
+感谢你对 FaceCheck-ClassroomAttend-BUPT 的关注！欢迎提交 Bug 报告、功能建议和代码贡献。
 
 ## 如何贡献
 
@@ -8,8 +8,8 @@
 
 ```bash
 # Fork 本仓库后克隆到本地
-git clone https://github.com/你的用户名/FaceAttend.git
-cd FaceAttend
+git clone https://github.com/你的用户名/FaceCheck-ClassroomAttend-BUPT.git
+cd FaceCheck-ClassroomAttend-BUPT
 ```
 
 ### 2. 创建开发分支

@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🎓 FaceAttend
+# 🎓 FaceCheck-ClassroomAttend-BUPT
 
 ### 基于人脸识别的智能课堂考勤与互动系统
 
@@ -83,8 +83,8 @@
 
 ```bash
 # 克隆仓库
-git clone https://github.com/你的用户名/FaceAttend.git
-cd FaceAttend
+git clone https://github.com/你的用户名/FaceCheck-ClassroomAttend-BUPT.git
+cd FaceCheck-ClassroomAttend-BUPT
 
 # 创建虚拟环境（推荐）
 python -m venv .venv
@@ -128,7 +128,7 @@ python app.py
 ## 📁 项目结构
 
 ```
-FaceAttend/
+FaceCheck-ClassroomAttend-BUPT/
 ├── app.py                  # 主程序（单文件全栈架构）
 ├── requirements.txt        # Python 依赖
 ├── README.md               # 项目说明

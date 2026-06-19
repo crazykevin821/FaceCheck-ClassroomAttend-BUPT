@@ -2,7 +2,7 @@
 
 ## 总体架构
 
-FaceAttend 采用**单文件全栈架构**，将数据库、业务逻辑、UI 全部封装在 `app.py` 中，降低部署和分发门槛。
+FaceCheck-ClassroomAttend-BUPT 采用**单文件全栈架构**，将数据库、业务逻辑、UI 全部封装在 `app.py` 中，降低部署和分发门槛。
 
 ```mermaid
 graph TB
